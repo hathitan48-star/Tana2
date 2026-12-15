@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="順化小碟蒸米餅 Bánh Bèo">
+  <defs>
+    <radialGradient id="bg-banhbeo" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#F8F3EA"/>
+      <stop offset="100%" stop-color="#E5DDD0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-banhbeo)"/>
+  <g opacity="0.28" stroke="#8C7A63" stroke-width="1" fill="none">
+    <rect x="28" y="28" width="744" height="544"/>
+  </g>
+  <!-- Bamboo tray -->
+  <circle cx="400" cy="306" r="214" fill="#D5B682" stroke="#9C7B47" stroke-width="8"/>
+  <circle cx="400" cy="306" r="196" fill="#DFC597"/>
+  <!-- 5 small ceramic saucers with steamed rice cakes -->
+  <g id="banh-beo-set">
+    <!-- Top Left -->
+    <circle cx="312" cy="228" r="68" fill="#FBF9F5" stroke="#B7C0BA" stroke-width="4"/>
+    <circle cx="312" cy="228" r="52" fill="#F4F1EA"/>
+    <circle cx="312" cy="228" r="24" fill="#EA580C" opacity="0.82"/>
+    <ellipse cx="322" cy="218" rx="10" ry="6" fill="#2F6E3C"/>
+    <!-- Top Right -->
+    <circle cx="488" cy="228" r="68" fill="#FBF9F5" stroke="#B7C0BA" stroke-width="4"/>
+    <circle cx="488" cy="228" r="52" fill="#F4F1EA"/>
+    <circle cx="488" cy="228" r="24" fill="#EA580C" opacity="0.82"/>
+    <ellipse cx="478" cy="238" rx="10" ry="6" fill="#2F6E3C"/>
+    <!-- Bottom Left -->
+    <circle cx="312" cy="388" r="68" fill="#FBF9F5" stroke="#B7C0BA" stroke-width="4"/>
+    <circle cx="312" cy="388" r="52" fill="#F4F1EA"/>
+    <circle cx="312" cy="388" r="24" fill="#EA580C" opacity="0.82"/>
+    <ellipse cx="326" cy="396" rx="10" ry="6" fill="#2F6E3C"/>
+    <!-- Bottom Right -->
+    <circle cx="488" cy="388" r="68" fill="#FBF9F5" stroke="#B7C0BA" stroke-width="4"/>
+    <circle cx="488" cy="388" r="52" fill="#F4F1EA"/>
+    <circle cx="488" cy="388" r="24" fill="#EA580C" opacity="0.82"/>
+    <ellipse cx="474" cy="378" rx="10" ry="6" fill="#2F6E3C"/>
+    <!-- Center Nuoc Mam dipping bowl -->
+    <circle cx="400" cy="308" r="52" fill="#FBF9F5" stroke="#9A3412" stroke-width="3"/>
+    <circle cx="400" cy="308" r="40" fill="#D97706" opacity="0.72"/>
+    <circle cx="394" cy="300" r="4" fill="#B91C1C"/>
+    <circle cx="410" cy="314" r="4" fill="#B91C1C"/>
+  </g>
+  <text x="52" y="72" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#78716C">HUẾ · BÁNH BÈO</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="西貢三色冰 Chè Ba Màu">
+  <defs>
+    <radialGradient id="bg-che" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#F6F2EA"/>
+      <stop offset="100%" stop-color="#E4DDD0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-che)"/>
+  <g opacity="0.28" stroke="#8C7A63" stroke-width="1" fill="none">
+    <rect x="28" y="28" width="744" height="544"/>
+  </g>
+  <!-- Glass shadow -->
+  <ellipse cx="404" cy="492" rx="108" ry="22" fill="#1C1917" opacity="0.14"/>
+  <!-- Tall dessert glass body -->
+  <path d="M312 136 L488 136 L466 474 C465 486, 454 494, 442 494 L358 494 C346 494, 335 486, 334 474 Z" fill="#FBF9F5" stroke="#B8B0A2" stroke-width="5"/>
+  <!-- Layer 1: Red kidney beans (bottom) -->
+  <path d="M337 398 L463 398 L458 470 C457 480, 449 486, 439 486 L361 486 C351 486, 343 480, 342 470 Z" fill="#7F1D1D"/>
+  <!-- Layer 2: Golden mung bean paste -->
+  <polygon points="331,322 469,322 463,398 337,398" fill="#F59E0B"/>
+  <!-- Layer 3: Pandan green jelly cubes -->
+  <polygon points="325,246 475,246 469,322 331,322" fill="#15803D"/>
+  <g fill="#22C55E" opacity="0.45">
+    <rect x="342" y="256" width="32" height="28" rx="4"/>
+    <rect x="386" y="270" width="34" height="30" rx="4"/>
+    <rect x="426" y="254" width="30" height="26" rx="4"/>
+  </g>
+  <!-- Layer 4: Coconut cream & crushed ice -->
+  <polygon points="319,176 481,176 475,246 325,246" fill="#FFFDF8"/>
+  <g fill="#E2E8F0" opacity="0.85">
+    <polygon points="340,188 370,176 382,208 352,216"/>
+    <polygon points="392,182 426,178 434,210 398,214"/>
+    <polygon points="434,192 466,184 464,218 432,216"/>
+  </g>
+  <!-- Long spoon -->
+  <path d="M446 92 L396 368" stroke="#94A3B8" stroke-width="8" stroke-linecap="round"/>
+  <text x="52" y="72" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#78716C">SÀI GÒN · CHÈ BA MÀU</text>
+</svg>

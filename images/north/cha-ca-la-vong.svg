@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="河內鱧魚鍋 Chả Cá Lã Vọng">
+  <defs>
+    <radialGradient id="bg-chaca" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#F6EFE3"/>
+      <stop offset="100%" stop-color="#E7DCC9"/>
+    </radialGradient>
+    <radialGradient id="pan-chaca" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#36322E"/>
+      <stop offset="85%" stop-color="#1E1B18"/>
+      <stop offset="100%" stop-color="#110F0D"/>
+    </radialGradient>
+    <linearGradient id="turmeric-fish" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8A328"/>
+      <stop offset="60%" stop-color="#C87518"/>
+      <stop offset="100%" stop-color="#9A480D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-chaca)"/>
+  <g opacity="0.28" stroke="#8C7A63" stroke-width="1" fill="none">
+    <rect x="28" y="28" width="744" height="544"/>
+  </g>
+  <!-- Skillet shadow and handle -->
+  <ellipse cx="408" cy="316" rx="194" ry="188" fill="#1C1917" opacity="0.14"/>
+  <path d="M562 418 L704 514 C716 522 706 538 692 529 L548 434 Z" fill="#292524"/>
+  <circle cx="688" cy="516" r="7" fill="#E7DCC9"/>
+  <!-- Cast iron pan -->
+  <circle cx="400" cy="304" r="188" fill="url(#pan-chaca)" stroke="#44403C" stroke-width="6"/>
+  <circle cx="400" cy="304" r="168" fill="#2A221A"/>
+  <!-- Sizzling oil sheen -->
+  <ellipse cx="400" cy="304" rx="154" ry="150" fill="#B46914" opacity="0.34"/>
+  <!-- Golden turmeric fish fillets -->
+  <g>
+    <rect x="275" y="218" width="112" height="62" rx="14" transform="rotate(-14 331 249)" fill="url(#turmeric-fish)"/>
+    <rect x="392" y="205" width="118" height="64" rx="14" transform="rotate(18 451 237)" fill="url(#turmeric-fish)"/>
+    <rect x="262" y="302" width="116" height="64" rx="14" transform="rotate(12 320 334)" fill="url(#turmeric-fish)"/>
+    <rect x="396" y="314" width="114" height="62" rx="14" transform="rotate(-18 453 345)" fill="url(#turmeric-fish)"/>
+    <rect x="336" y="266" width="108" height="58" rx="14" transform="rotate(5 390 295)" fill="#E09422"/>
+    <!-- Sear marks -->
+    <path d="M292 238 L354 226 M304 256 L362 246 M416 226 L478 244 M286 322 L348 338 M418 352 L482 332" stroke="#6E3008" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <!-- Fresh dill & scallions -->
+  <g stroke="#2D6A3E" stroke-width="3.2" stroke-linecap="round" fill="none">
+    <path d="M310 210 C330 240, 355 265, 385 280"/>
+    <path d="M326 226 L306 242 M338 242 L358 228 M356 260 L338 274"/>
+    <path d="M476 286 C450 296, 424 316, 405 344"/>
+    <path d="M456 296 L472 316 M436 312 L416 298"/>
+    <path d="M320 380 C346 356, 376 346, 410 356"/>
+  </g>
+  <g fill="#4A8B4F">
+    <ellipse cx="366" cy="242" rx="18" ry="5" transform="rotate(-35 366 242)"/>
+    <ellipse cx="440" cy="284" rx="20" ry="5" transform="rotate(24 440 284)"/>
+    <ellipse cx="352" cy="356" rx="18" ry="5" transform="rotate(-12 352 356)"/>
+    <ellipse cx="430" cy="378" rx="16" ry="5" transform="rotate(38 430 378)"/>
+  </g>
+  <!-- Peanuts & chili rings -->
+  <g fill="#E5C087">
+    <ellipse cx="348" cy="296" rx="7" ry="5"/>
+    <ellipse cx="418" cy="264" rx="7" ry="5"/>
+    <ellipse cx="386" cy="336" rx="7" ry="5"/>
+    <ellipse cx="456" cy="322" rx="6" ry="4"/>
+  </g>
+  <g stroke="#B91C1C" stroke-width="3" fill="none">
+    <circle cx="378" cy="272" r="7"/>
+    <circle cx="426" cy="316" r="6"/>
+  </g>
+  <!-- Small shrimp paste / dipping bowl -->
+  <circle cx="152" cy="442" r="56" fill="#FBF9F5" stroke="#D6CEBE" stroke-width="3"/>
+  <circle cx="152" cy="442" r="42" fill="#7C5268"/>
+  <circle cx="146" cy="436" r="10" fill="#B91C1C" opacity="0.65"/>
+  <!-- Caption stamp -->
+  <text x="52" y="72" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#78716C">HÀ NỘI · CHẢ CÁ LÃ VỌNG</text>
+</svg>

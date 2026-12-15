@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="河內蛋咖啡 Cà Phê Trứng">
+  <defs>
+    <radialGradient id="bg-eggcoffee" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#F7F1E6"/>
+      <stop offset="100%" stop-color="#E5DAC7"/>
+    </radialGradient>
+    <radialGradient id="foam-top" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FFF4C2"/>
+      <stop offset="70%" stop-color="#F4D37E"/>
+      <stop offset="100%" stop-color="#D8A74A"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-eggcoffee)"/>
+  <g opacity="0.28" stroke="#8C7A63" stroke-width="1" fill="none">
+    <rect x="28" y="28" width="744" height="544"/>
+  </g>
+  <!-- Warm water bowl beneath cup -->
+  <ellipse cx="406" cy="340" rx="200" ry="188" fill="#1C1917" opacity="0.12"/>
+  <circle cx="400" cy="328" r="184" fill="#EAE4D8" stroke="#C8BFA8" stroke-width="4"/>
+  <circle cx="400" cy="328" r="160" fill="#D5D8D2" opacity="0.7"/>
+  <!-- Cup handle -->
+  <path d="M518 292 C572 292, 578 364, 518 364" fill="none" stroke="#FAF7F0" stroke-width="22" stroke-linecap="round"/>
+  <path d="M518 292 C572 292, 578 364, 518 364" fill="none" stroke="#C5BCB0" stroke-width="3" stroke-linecap="round"/>
+  <!-- Porcelain cup rim -->
+  <circle cx="400" cy="328" r="128" fill="#FBF9F5" stroke="#D2C9BA" stroke-width="5"/>
+  <!-- Dark robusta coffee ring underneath -->
+  <circle cx="400" cy="328" r="112" fill="#2A160B"/>
+  <!-- Creamy egg yolk foam -->
+  <circle cx="400" cy="328" r="106" fill="url(#foam-top)"/>
+  <!-- Foam swirl and cocoa dusting -->
+  <path d="M352 310 C384 282, 434 294, 444 328 C452 356, 412 378, 382 362 C362 350, 368 320, 396 318" fill="none" stroke="#B47622" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <g fill="#5C3218" opacity="0.65">
+    <circle cx="384" cy="304" r="2.2"/>
+    <circle cx="418" cy="316" r="1.8"/>
+    <circle cx="398" cy="344" r="2.4"/>
+    <circle cx="430" cy="346" r="1.6"/>
+    <circle cx="366" cy="336" r="2.0"/>
+    <circle cx="406" cy="298" r="1.5"/>
+  </g>
+  <!-- Small vintage spoon on saucer -->
+  <path d="M188 470 L282 418" stroke="#9E978B" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="294" cy="412" rx="18" ry="11" transform="rotate(-28 294 412)" fill="#B8B0A2" stroke="#8C857A" stroke-width="2"/>
+  <text x="52" y="72" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#78716C">HÀ NỘI · CÀ PHÊ TRỨNG</text>
+</svg>

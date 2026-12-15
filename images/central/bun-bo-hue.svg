@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="順化牛肉米線 Bún Bò Huế">
+  <defs>
+    <radialGradient id="bg-bbh" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#F7EFE7"/>
+      <stop offset="100%" stop-color="#E7D8CB"/>
+    </radialGradient>
+    <radialGradient id="broth-bbh" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#D9531E"/>
+      <stop offset="70%" stop-color="#A82D0E"/>
+      <stop offset="100%" stop-color="#781C08"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-bbh)"/>
+  <g opacity="0.28" stroke="#8C7A63" stroke-width="1" fill="none">
+    <rect x="28" y="28" width="744" height="544"/>
+  </g>
+  <!-- Ceramic bowl -->
+  <ellipse cx="406" cy="316" rx="196" ry="190" fill="#1C1917" opacity="0.13"/>
+  <circle cx="400" cy="304" r="190" fill="#FBF9F5" stroke="#C9BFA8" stroke-width="6"/>
+  <circle cx="400" cy="304" r="172" fill="#2A4D3E" opacity="0.14"/>
+  <!-- Spicy lemongrass annatto broth -->
+  <circle cx="400" cy="304" r="166" fill="url(#broth-bbh)"/>
+  <!-- Thick round rice vermicelli noodles -->
+  <g fill="none" stroke="#F8F3EA" stroke-width="7" stroke-linecap="round" opacity="0.92">
+    <path d="M278 278 C316 244, 382 254, 412 294"/>
+    <path d="M270 306 C320 278, 396 292, 434 334"/>
+    <path d="M294 344 C340 318, 404 332, 444 374"/>
+    <path d="M322 378 C374 358, 434 368, 474 402"/>
+  </g>
+  <!-- Beef shank slices & pork roll -->
+  <ellipse cx="458" cy="264" rx="48" ry="34" transform="rotate(-15 458 264)" fill="#7A3E2E" stroke="#532519" stroke-width="3"/>
+  <path d="M432 258 C452 248, 474 258, 488 268" stroke="#D9B79C" stroke-width="3" fill="none" opacity="0.7"/>
+  <circle cx="348" cy="240" r="34" fill="#D4A478" stroke="#9C6A44" stroke-width="3"/>
+  <circle cx="486" cy="342" r="32" fill="#5D241C" stroke="#3D1610" stroke-width="3"/>
+  <!-- Chili oil droplets -->
+  <g fill="#F97316" opacity="0.82">
+    <circle cx="312" cy="252" r="7"/>
+    <circle cx="394" cy="212" r="5"/>
+    <circle cx="516" cy="296" r="8"/>
+    <circle cx="344" cy="404" r="6"/>
+  </g>
+  <!-- Scallions, onion & herbs -->
+  <g fill="#2F6E3C">
+    <ellipse cx="404" cy="306" rx="18" ry="8" transform="rotate(24 404 306)"/>
+    <ellipse cx="430" cy="322" rx="16" ry="7" transform="rotate(-32 430 322)"/>
+    <ellipse cx="384" cy="326" rx="14" ry="7" transform="rotate(60 384 326)"/>
+  </g>
+  <!-- Side lime & chilies -->
+  <circle cx="648" cy="422" r="36" fill="#65A30D" stroke="#FBF9F5" stroke-width="4"/>
+  <circle cx="648" cy="422" r="27" fill="#D9F99D"/>
+  <text x="52" y="72" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#78716C">HUẾ · BÚN BÒ HUẾ</text>
+</svg>

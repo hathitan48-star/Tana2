@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>越南風味誌 — 越南美食文化資料庫</title>
+  <meta name="description" content="收錄北越、中越、南越經典料理的中文靜態美食資料庫，提供地區風味探索、香料百科與口袋採買清單。" />
+  <meta property="og:title" content="越南風味誌 — 越南美食文化資料庫" />
+  <meta property="og:description" content="從河內老街湯煙到西貢巷弄麵包香，探索十四道經典越南料理與風土香料檔案。" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <!-- 頂部導覽列：嚴格三區段結構（品牌字標 · 四個單行導覽連結 · 單一主要動作） -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#/catalog" class="brand-wordmark" data-nav="catalog">越南風味誌</a>
+
+      <nav class="site-nav" aria-label="主導覽列">
+        <a href="#/catalog" class="nav-link is-active" data-nav="catalog">美食圖鑑</a>
+        <a href="#/regions" class="nav-link" data-nav="regions">地理風味</a>
+        <a href="#/ingredients" class="nav-link" data-nav="ingredients">香料百科</a>
+        <a href="#/saved" class="nav-link" data-nav="saved">我的清單 <span id="nav-saved-count" class="tabular-nums">(0)</span></a>
+      </nav>
+
+      <div class="header-action">
+        <button type="button" id="random-dish-btn" class="btn-primary">隨機推薦</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <!-- 視圖 1：美食圖鑑（首頁與完整資料庫） -->
+    <section id="view-catalog" class="spa-view is-active" aria-labelledby="hero-heading">
+      <!-- 編輯室 Hero 雙欄區 -->
+      <div class="hero-section">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="editorial-kicker">典藏收錄 · 北中南風土飲食檔案</p>
+            <h1 id="hero-heading" class="hero-title">從河內老街湯煙，到西貢巷弄的麵包香</h1>
+            <p class="hero-lead">
+              以食物為經、地理為緯，梳理越南南北狹長國土上的飲食脈絡。瀏覽十四道代表性料理的身世沿革、香料結構、五味平衡與道地吃法。
+            </p>
+            <div class="hero-controls">
+              <div class="search-box">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="M20 20l-3.5-3.5" stroke-linecap="round" />
+                </svg>
+                <label for="search-input" class="sr-only">搜尋越南料理名稱、食材或城市</label>
+                <input
+                  id="search-input"
+                  type="search"
+                  placeholder="搜尋料理、越文拼音、城市或關鍵香料（如：魚露、香茅）"
+                  autocomplete="off"
+                />
+                <button type="button" id="clear-search-btn" class="clear-input-btn" aria-label="清除搜尋" hidden>×</button>
+              </div>
+              <button type="button" id="scroll-catalog-btn" class="btn-secondary">瀏覽圖鑑</button>
+            </div>
+          </div>
+
+          <figure class="hero-media">
+            <div class="hero-image-frame">
+              <img
+                src="./images/north/pho-bo.jpg"
+                alt="熱氣騰騰的河內傳統生熟牛肉河粉，桌邊擺放青檸、九層塔與辣椒"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <figcaption class="figure-caption">
+              圖 01 · 河內傳統生熟牛肉河粉（Phở Bò），以炭烤老薑與八角慢熬六小時的清澈高湯。
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- 四欄總覽數據條 -->
+        <div class="kpi-strip" aria-label="資料庫館藏概覽">
+          <div class="kpi-item">
+            <span class="kpi-label">收錄經典料理</span>
+            <strong class="kpi-value tabular-nums">14 道</strong>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">地理飲食分區</span>
+            <strong class="kpi-value tabular-nums">3 大區域</strong>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">收錄核心香料</span>
+            <strong class="kpi-value tabular-nums">12 種</strong>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">我的口袋名單</span>
+            <strong id="kpi-saved-count" class="kpi-value tabular-nums">0 道</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- 篩選工具列 -->
+      <section id="catalog-section" class="catalog-section" aria-label="料理檢索與篩選">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">料理索引 · 互動檢索</p>
+            <h2 class="section-title">越南代表料理圖鑑</h2>
+          </div>
+          <div class="results-summary">
+            <span id="results-count" class="tabular-nums">顯示 14 / 14 道料理</span>
+          </div>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="filter-group" role="group" aria-label="依地理分區篩選">
+            <span class="filter-label">地區</span>
+            <div class="segmented-bar" id="region-filters">
+              <button type="button" class="seg-btn is-active" data-region="all">全部地區</button>
+              <button type="button" class="seg-btn" data-region="north">北越</button>
+              <button type="button" class="seg-btn" data-region="central">中越</button>
+              <button type="button" class="seg-btn" data-region="south">南越</button>
+            </div>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="依料理類型篩選">
+            <span class="filter-label">分類</span>
+            <div class="segmented-bar" id="category-filters">
+              <button type="button" class="seg-btn is-active" data-category="all">全部分類</button>
+              <button type="button" class="seg-btn" data-category="noodles">湯麵粉食</button>
+              <button type="button" class="seg-btn" data-category="street">街頭小食</button>
+              <button type="button" class="seg-btn" data-category="rice">米飯主菜</button>
+              <button type="button" class="seg-btn" data-category="drinks">飲品甜湯</button>
+            </div>
+          </div>
+
+          <div class="filter-selects">
+            <label class="select-wrap">
+              <span class="filter-label">辣度</span>
+              <select id="spice-filter">
+                <option value="all">不限辣度</option>
+                <option value="0">不辣</option>
+                <option value="1">微辣</option>
+                <option value="2">中辣</option>
+              </select>
+            </label>
+
+            <label class="select-wrap">
+              <span class="filter-label">排序</span>
+              <select id="sort-select">
+                <option value="default">編號排序</option>
+                <option value="time-asc">料理時間：由短到長</option>
+                <option value="calories-asc">熱量：由低到高</option>
+                <option value="spice-desc">辣度：由高到低</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- 料理卡片網格 -->
+        <div id="dish-grid" class="dish-grid" aria-live="polite"></div>
+
+        <!-- 空狀態 -->
+        <div id="catalog-empty" class="empty-state" hidden>
+          <h3>查無符合條件的料理</h3>
+          <p>找不到符合目前關鍵字或篩選條件的料理，請嘗試調整地區或清除搜尋詞。</p>
+          <button type="button" id="reset-filters-btn" class="btn-secondary">重設所有篩選</button>
+        </div>
+      </section>
+    </section>
+
+    <!-- 視圖 2：地理風味（北中南風土對比與互動地圖） -->
+    <section id="view-regions" class="spa-view" aria-labelledby="regions-heading" hidden>
+      <div class="view-intro">
+        <p class="editorial-kicker">地理風土 · 北中南飲食光譜</p>
+        <h1 id="regions-heading" class="view-title">從紅河平原到湄公河口的味覺遷徙</h1>
+        <p class="view-lead">
+          點擊地圖上的地理區域或下方分區卡片，深入比較北越、中越與南越在氣候、高湯哲學與草本運用上的細微差異。
+        </p>
+      </div>
+
+      <div class="regions-layout">
+        <div class="vietnam-map-panel">
+          <div class="map-header">
+            <span class="map-caption">越南地理分區示意圖 · 點選區域切換檔案</span>
+          </div>
+          <svg id="vietnam-map-svg" class="vietnam-map" viewBox="0 0 360 560" role="img" aria-label="越南北中南地理風味互動地圖">
+            <defs>
+              <pattern id="sea-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(28,25,23,0.05)" stroke-width="1" />
+              </pattern>
+            </defs>
+            <rect width="360" height="560" fill="url(#sea-grid)" rx="8" />
+            <!-- 北越 Bắc Bộ -->
+            <path
+              class="map-region is-selected"
+              data-region-select="north"
+              d="M95,48 L158,36 L216,66 L232,102 L198,144 L178,182 L134,186 L108,148 L72,118 L76,74 Z"
+            />
+            <!-- 中越 Trung Bộ -->
+            <path
+              class="map-region"
+              data-region-select="central"
+              d="M134,186 L178,182 L196,218 L228,266 L246,322 L238,376 L202,388 L178,348 L182,296 L154,242 Z"
+            />
+            <!-- 南越 Nam Bộ -->
+            <path
+              class="map-region"
+              data-region-select="south"
+              d="M178,348 L202,388 L238,376 L236,416 L202,458 L164,504 L126,512 L106,466 L124,418 L152,388 Z"
+            />
+            <!-- 地標標記 -->
+            <g class="map-pin" data-region-select="north">
+              <circle cx="154" cy="106" r="5" />
+              <text x="166" y="110">河內 Hà Nội</text>
+            </g>
+            <g class="map-pin" data-region-select="central">
+              <circle cx="208" cy="272" r="5" />
+              <text x="220" y="276">順化 · 會安</text>
+            </g>
+            <g class="map-pin" data-region-select="south">
+              <circle cx="168" cy="442" r="5" />
+              <text x="180" y="446">西貢 Sài Gòn</text>
+            </g>
+          </svg>
+        </div>
+
+        <div id="region-detail-panel" class="region-detail-panel"></div>
+      </div>
+    </section>
+
+    <!-- 視圖 3：香料百科 -->
+    <section id="view-ingredients" class="spa-view" aria-labelledby="ingredients-heading" hidden>
+      <div class="view-intro">
+        <p class="editorial-kicker">調味檔案 · 香草、辛香料與發酵工藝</p>
+        <h1 id="ingredients-heading" class="view-title">構成越南風味的十二味關鍵食材</h1>
+        <p class="view-lead">
+          魚露的鹹鮮、香茅的木質柑橘調，以及紫蘇與蒔蘿的鮮活草本氣息，共同編織出越南料理輕盈卻不失深度的味覺記憶。
+        </p>
+      </div>
+
+      <div class="ingredient-toolbar">
+        <div class="segmented-bar" id="ingredient-filters" role="group" aria-label="依食材屬性篩選">
+          <button type="button" class="seg-btn is-active" data-ing-cat="all">全部食材</button>
+          <button type="button" class="seg-btn" data-ing-cat="發酵醬料">發酵醬料</button>
+          <button type="button" class="seg-btn" data-ing-cat="香草">香草</button>
+          <button type="button" class="seg-btn" data-ing-cat="香料">香料</button>
+          <button type="button" class="seg-btn" data-ing-cat="主食基底">主食基底</button>
+        </div>
+      </div>
+
+      <div id="ingredients-grid" class="ingredients-grid"></div>
+    </section>
+
+    <!-- 視圖 4：我的清單（收藏料理與自動彙整採買清單） -->
+    <section id="view-saved" class="spa-view" aria-labelledby="saved-heading" hidden>
+      <div class="view-intro">
+        <p class="editorial-kicker">個人典藏 · 料理筆記與食材備料</p>
+        <h1 id="saved-heading" class="view-title">我的越南美食口袋名單</h1>
+        <p class="view-lead">
+          收藏喜愛的經典料理，系統將自動為您彙整所需的核心香料與主食食材，方便下廚備料或規劃越南美食之旅。所有資料皆儲存於瀏覽器本機。
+        </p>
+      </div>
+
+      <div id="saved-content"></div>
+    </section>
+  </main>
+
+  <!-- 料理詳情檢視抽屜／彈窗 -->
+  <div id="dish-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-topbar">
+        <span id="modal-accession" class="modal-accession tabular-nums">ACC. VN-01</span>
+        <div class="modal-actions">
+          <button type="button" id="modal-prev-btn" class="btn-ghost" aria-label="上一道料理">← 上一道</button>
+          <button type="button" id="modal-next-btn" class="btn-ghost" aria-label="下一道料理">下一道 →</button>
+          <button type="button" id="modal-close-btn" class="btn-close" aria-label="關閉詳情視窗">關閉 ✕</button>
+        </div>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- 複製成功提示 -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>越南風味誌</strong>
+        <span>中文靜態越南料理文化資料庫 · 純 HTML / CSS / JavaScript 建構</span>
+      </div>
+      <div class="footer-links">
+        <a href="#/catalog">美食圖鑑</a>
+        <a href="#/regions">地理風味</a>
+        <a href="#/ingredients">香料百科</a>
+        <a href="#/saved">我的清單</a>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="./js/data.js"></script>
+  <script defer src="./js/app.js"></script>
+</body>
+</html>

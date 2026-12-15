@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="越式香脆煎餅 Bánh Xèo">
+  <defs>
+    <radialGradient id="bg-banhxeo" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#F7F1E2"/>
+      <stop offset="100%" stop-color="#E7DBC2"/>
+    </radialGradient>
+    <linearGradient id="crepe-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FACC15"/>
+      <stop offset="65%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-banhxeo)"/>
+  <g opacity="0.28" stroke="#8C7A63" stroke-width="1" fill="none">
+    <rect x="28" y="28" width="744" height="544"/>
+  </g>
+  <!-- Ceramic platter -->
+  <ellipse cx="406" cy="320" rx="224" ry="184" fill="#1C1917" opacity="0.12"/>
+  <ellipse cx="400" cy="308" rx="220" ry="180" fill="#FBF9F5" stroke="#C9BFA8" stroke-width="5"/>
+  <!-- Fresh lettuce & mustard greens -->
+  <g fill="#2D6A3E">
+    <ellipse cx="268" cy="362" rx="68" ry="44" transform="rotate(-22 268 362)"/>
+    <ellipse cx="522" cy="248" rx="64" ry="42" transform="rotate(18 522 248)"/>
+    <ellipse cx="536" cy="356" rx="58" ry="36" transform="rotate(-12 536 356)"/>
+  </g>
+  <!-- Folded crispy golden crepe -->
+  <path d="M236 286 C268 188, 496 176, 558 296 L248 394 Z" fill="#D97706" stroke="#92400E" stroke-width="3"/>
+  <path d="M236 286 C264 388, 472 412, 558 296 Z" fill="url(#crepe-gold)" stroke="#92400E" stroke-width="3"/>
+  <!-- Crispy lace bubbles & filling peeking out -->
+  <g fill="#FDE047" opacity="0.65">
+    <circle cx="322" cy="322" r="9"/>
+    <circle cx="388" cy="342" r="12"/>
+    <circle cx="446" cy="316" r="8"/>
+    <circle cx="352" cy="296" r="7"/>
+  </g>
+  <!-- Bean sprouts & shrimp peeking out at fold -->
+  <path d="M276 286 C320 272, 380 264, 444 276" stroke="#FAF7F0" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="348" cy="272" r="14" fill="#EA580C"/>
+  <circle cx="418" cy="268" r="14" fill="#EA580C"/>
+  <text x="52" y="72" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#78716C">MIỀN NAM · BÁNH XÈO</text>
+</svg>

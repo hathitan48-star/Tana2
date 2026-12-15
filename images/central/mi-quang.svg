@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="廣南薑黃麵 Mì Quảng">
+  <defs>
+    <radialGradient id="bg-miquang" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#F7F1E4"/>
+      <stop offset="100%" stop-color="#E6DBC5"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-miquang)"/>
+  <g opacity="0.28" stroke="#8C7A63" stroke-width="1" fill="none">
+    <rect x="28" y="28" width="744" height="544"/>
+  </g>
+  <ellipse cx="406" cy="316" rx="194" ry="188" fill="#1C1917" opacity="0.12"/>
+  <circle cx="400" cy="304" r="186" fill="#FBF9F5" stroke="#B59E7D" stroke-width="6"/>
+  <circle cx="400" cy="304" r="168" fill="#E8B95B" opacity="0.35"/>
+  <!-- Turmeric yellow flat noodles -->
+  <g fill="none" stroke="#EAB308" stroke-width="11" stroke-linecap="round">
+    <path d="M274 294 C330 264, 412 276, 474 316"/>
+    <path d="M280 326 C336 300, 416 314, 476 352"/>
+    <path d="M304 358 C362 336, 428 348, 480 384"/>
+  </g>
+  <!-- Sesame rice cracker (Banh Trang Me) -->
+  <path d="M242 260 A120 120 0 0 1 398 158 L356 276 Z" fill="#F2E2BA" stroke="#C4A66C" stroke-width="3"/>
+  <g fill="#292524">
+    <circle cx="310" cy="212" r="2.2"/>
+    <circle cx="338" cy="198" r="2.2"/>
+    <circle cx="292" cy="238" r="2.2"/>
+    <circle cx="354" cy="224" r="2.2"/>
+    <circle cx="324" cy="244" r="2.2"/>
+  </g>
+  <!-- Poached prawns -->
+  <path d="M402 252 C432 232, 472 246, 466 284 C462 296, 442 292, 438 274 C434 260, 414 262, 402 252 Z" fill="#EA580C" stroke="#9A3412" stroke-width="2.5"/>
+  <path d="M444 304 C476 286, 514 302, 506 340 C502 352, 482 346, 480 328 C476 314, 456 314, 444 304 Z" fill="#EA580C" stroke="#9A3412" stroke-width="2.5"/>
+  <!-- Quail eggs -->
+  <ellipse cx="364" cy="336" rx="22" ry="18" fill="#FAF7F0" stroke="#D6CEBE" stroke-width="2"/>
+  <circle cx="364" cy="336" r="9" fill="#F59E0B"/>
+  <ellipse cx="420" cy="368" rx="22" ry="18" fill="#FAF7F0" stroke="#D6CEBE" stroke-width="2"/>
+  <circle cx="420" cy="368" r="9" fill="#F59E0B"/>
+  <!-- Roasted peanuts & herbs -->
+  <g fill="#C68B59">
+    <ellipse cx="394" cy="296" rx="8" ry="5"/>
+    <ellipse cx="426" cy="316" rx="8" ry="5"/>
+    <ellipse cx="378" cy="314" rx="7" ry="5"/>
+  </g>
+  <g fill="#15803D">
+    <ellipse cx="330" cy="384" rx="26" ry="14" transform="rotate(-18 330 384)"/>
+    <ellipse cx="374" cy="404" rx="22" ry="12" transform="rotate(22 374 404)"/>
+  </g>
+  <text x="52" y="72" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#78716C">QUẢNG NAM · MÌ QUẢNG</text>
+</svg>

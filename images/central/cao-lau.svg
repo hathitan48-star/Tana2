@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="會安高樓麵 Cao Lầu">
+  <defs>
+    <radialGradient id="bg-caolau" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#F6F2E9"/>
+      <stop offset="100%" stop-color="#E3DAC8"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-caolau)"/>
+  <g opacity="0.28" stroke="#8C7A63" stroke-width="1" fill="none">
+    <rect x="28" y="28" width="744" height="544"/>
+  </g>
+  <!-- Hoi An ceramic bowl -->
+  <ellipse cx="406" cy="316" rx="194" ry="188" fill="#1C1917" opacity="0.12"/>
+  <circle cx="400" cy="304" r="186" fill="#FBF9F5" stroke="#4D6B7E" stroke-width="7"/>
+  <circle cx="400" cy="304" r="168" fill="#EDE6D6"/>
+  <!-- Fresh herbs base -->
+  <g fill="#2E6B3E">
+    <ellipse cx="320" cy="368" rx="46" ry="26" transform="rotate(-24 320 368)"/>
+    <ellipse cx="364" cy="396" rx="42" ry="24" transform="rotate(14 364 396)"/>
+    <ellipse cx="294" cy="314" rx="38" ry="22" transform="rotate(-54 294 314)"/>
+  </g>
+  <!-- Thick amber ash-water noodles -->
+  <g fill="none" stroke="#D2B47C" stroke-width="10" stroke-linecap="round">
+    <path d="M294 274 C340 248, 412 254, 464 288"/>
+    <path d="M286 300 C338 282, 410 294, 456 324"/>
+    <path d="M308 332 C356 318, 420 330, 460 358"/>
+    <path d="M332 362 C384 352, 434 364, 468 388"/>
+  </g>
+  <!-- Char siu pork slices -->
+  <g>
+    <rect x="404" y="218" width="96" height="44" rx="16" transform="rotate(14 452 240)" fill="#8F301B" stroke="#5A1A0D" stroke-width="3"/>
+    <rect x="424" y="266" width="98" height="44" rx="16" transform="rotate(24 473 288)" fill="#A33B22" stroke="#5A1A0D" stroke-width="3"/>
+    <rect x="410" y="320" width="92" height="42" rx="16" transform="rotate(34 456 341)" fill="#8F301B" stroke="#5A1A0D" stroke-width="3"/>
+  </g>
+  <!-- Crispy fried Cao Lau croutons -->
+  <g fill="#D99B38" stroke="#9A6012" stroke-width="2">
+    <rect x="330" y="230" width="28" height="28" rx="4" transform="rotate(18 344 244)"/>
+    <rect x="372" y="212" width="26" height="26" rx="4" transform="rotate(-12 385 225)"/>
+    <rect x="358" y="262" width="26" height="26" rx="4" transform="rotate(32 371 275)"/>
+  </g>
+  <text x="52" y="72" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#78716C">HỘI AN · CAO LẦU</text>
+</svg>
